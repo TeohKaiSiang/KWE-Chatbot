@@ -1,0 +1,18 @@
+Malaysia Customs Prototype Knowledge
+
+For this prototype, import shipments use CUSTOMS_FORM_K1_IMPORT.
+
+Export shipments use CUSTOMS_FORM_K2_EXPORT.
+
+Air freight shipments normally contain an Air Waybill.
+
+Sea freight shipments normally contain a Bill of Lading.
+
+Commercial invoices and packing lists are common supporting documents
+for international import and export shipments.
+
+Bonded warehouse transfer scenarios in this prototype use
+CUSTOMS_FORM_K8.
+
+These rules are prototype knowledge and must not be treated as legal
+advice or production customs rules.

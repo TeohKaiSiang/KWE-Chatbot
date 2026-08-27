@@ -1,0 +1,28 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+:root {
+  --bg: #f4f6f9;              /* page background -- light neutral grey */
+  --panel: #ffffff;            /* header / sidebar / cards */
+  --bubble-user: #0a4fa0;       /* MaiStorage-style corporate navy-blue */
+  --bubble-ai: #eef2f7;          /* light grey-blue assistant bubble */
+  --text: #17233d;                /* dark navy body text, not pure black */
+  --muted: #6b7686;                /* secondary/muted text */
+  --accent: #16a34a;                /* status "connected" dot + streaming cursor -- kept distinct from brand blue */
+  --border: #dfe4ec;                  /* light hairline borders */
+  --danger: #d92d20;                   /* error red */
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #app {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}

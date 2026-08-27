@@ -1,0 +1,13 @@
+.git
+.gitignore
+.venv
+venv
+__pycache__
+*.pyc
+.pytest_cache
+.env
+frontend/node_modules
+frontend/dist
+node_modules
+*.db
+rag_store.json
